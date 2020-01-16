@@ -1,1 +1,1 @@
-# verkefni 1
+* verkefni 1
