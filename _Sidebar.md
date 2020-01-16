@@ -1,1 +1,1 @@
-[verkefni 1](https://github.com/Agust-jens/VESM1VS05AU/wiki/_Sidebar/)
+# 
