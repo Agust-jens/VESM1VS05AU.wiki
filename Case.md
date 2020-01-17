@@ -1,4 +1,4 @@
-# Ritgerð um Arduino hulstur 
+# Skýrsla um Arduino hulstur 
 
 ### Tilgangurinn
 Segjum að þú missir það kannski óvart á gólfið og þá mundi það ekki eyðileggst vegna hulstrið og líka til að ferðast með það með að sitja það í vasann.
