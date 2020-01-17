@@ -1,1 +1,1 @@
-* [Útskýring](https://github.com/Agust-jens/VESM1VS05AU/wiki/Case)
+* [Útskýring af Hulstrið](https://github.com/Agust-jens/VESM1VS05AU/wiki/Case)
