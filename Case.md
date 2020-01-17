@@ -8,5 +8,5 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 
 ### Verkferlið
 Ég notaði tinkercad til að gera hulsturinn
-![](C:/Users/Notandi/Pictures/Screenshots/Screenshot%20(5).png)
+![as](C:/Users/Notandi/Pictures/Screenshots/Screenshot%20(5).png)
 ![](C:/Users/Notandi/Pictures/Screenshots/Screenshot%20(4).png)
