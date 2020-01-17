@@ -13,3 +13,5 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 
 [Niðurhala hönnunarteikningu](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case.stl)
 
+![](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(6).png)
+
