@@ -10,5 +10,6 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 Ég notaði tinkercad til að gera hulsturinn
 
 [Hönnunarteikning af arduino hulstur í Tinkercad](https://www.tinkercad.com/things/1kB2ZxEVUS9-arduino-case)
-[niðurhala](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case.stl)
+
+[Niðurhala hönnunarteikningu](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case.stl)
 
