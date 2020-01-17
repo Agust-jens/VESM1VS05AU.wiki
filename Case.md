@@ -1,7 +1,7 @@
 # Ritgerð um Arduino hulstur 
 
 ### Tilgangurinn
-Segjum að þú missir það kannski óvart á gólfið og þá mundi það ekki eyðileggst vegna hulstrið og líka til að ferðast með það bara sitja það í vasann.
+Segjum að þú missir það kannski óvart á gólfið og þá mundi það ekki eyðileggst vegna hulstrið og líka til að ferðast með það með að sitja það í vasann.
 
 ### Helstu atriði og vandamál sem ég þurfti að leysa
 Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykkið fer út og stærðin af boxinu en það var ekkert mál með Arduino frumgerð. Mesta Vandamálið var að gera festinguna eins og ég þurfti að hafa tvo box og festa það saman svo það haldist og renni í gegn en svo fattaði ég að holunar í lokinu var í öfugu megin og þá þurfti ég að finna lausn með því að gera holur aftan á lokinu svo núna þarf ég renna í gegn framan á en ég vildi að það renni aftan á.
