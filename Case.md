@@ -9,5 +9,5 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 ### Verkferlið
 Ég notaði tinkercad til að gera hulsturinn
 
-[Hönnunarteikning af arduino í Tinkercad](https://www.tinkercad.com/things/1kB2ZxEVUS9-arduino-case)
+[Hönnunarteikning af arduino hulstur í Tinkercad](https://www.tinkercad.com/things/1kB2ZxEVUS9-arduino-case)
 
