@@ -8,4 +8,5 @@ Sem ég þurfti að ná helst var holunar sem svarta og hvíta stykkið fer út 
 
 ### Verkferlið
 Ég notaði tinkercad til að gera hulsturinn
-
+![](C:/Users/Notandi/Pictures/Screenshots/Screenshot%20(5).png)
+![](C:/Users/Notandi/Pictures/Screenshots/Screenshot%20(4).png)
