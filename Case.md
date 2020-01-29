@@ -20,4 +20,6 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 ![prototype](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case.jpg)
 
 ![með lokinu](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case%20me%C3%B0%20loki.jpg)´
-Það voru nokkur vandamál þegar ég fékk það. Eins og lokið er með holur en það er ekki nógu djúpt að ég get renna það í gegn og líka að það passar ekki ofan á hulsturinn með arduino caseinu.
+
+
+Það voru nokkur vandamál þegar ég fékk það. Eins og lokið er með holur en það er ekki nógu djúpt að ég get renna það í gegn og líka að það passar ekki ofan á caseinu með arduino.
