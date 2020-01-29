@@ -15,4 +15,5 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 
 ![](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(6).png)
 
-![](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(7).png)
+![með loki](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(7).png)
+
