@@ -15,5 +15,8 @@ Sem ég þurfti að ná helst mín vegna var holunar sem svarta og hvíta stykki
 
 ![](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(6).png)
 
-![með loki](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(7).png)
+![](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Screenshot%20(7).png)
 
+[prototype](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case.jpg)
+
+[með lokinu](https://github.com/Agust-jens/VESM1VS05AU/blob/master/arduino%20case%20me%C3%B0%20loki.jpg)
