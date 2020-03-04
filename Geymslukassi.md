@@ -1,1 +1,1 @@
-ass
+Ég notaði Tabbed Box Maker extension í Inkscape
