@@ -1,6 +1,7 @@
 Ég notaði Tabbed Box Maker extension í Inkscape.
 Svo náði ég í það með því að fara í extensions í laser tools og stillti það réttri stærð o.fl.
-Ég lengdi líka bæði strikin á toppnum á kassanum svo ég gæti opna það.
+Eftir það lengdi líka bæði strikin á toppnum á kassanum svo ég gæti opna það.
+Síðan notaði ég tracebitmap til að taka af litinn af quagmire chungus
 
 ![mynd](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Cutter%20box.png)
 
