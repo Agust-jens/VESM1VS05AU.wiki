@@ -1,6 +1,6 @@
 Ég notaði Tabbed Box Maker extension í Inkscape.
 Svo náði ég í það með því að fara í extensions í laser tools og stillti það réttri stærð o.fl.
-Ég lengdi líka bæði strikin á toppnum á kassanum svo ég get opna það.
+Ég lengdi líka bæði strikin á toppnum á kassanum svo ég gæti opna það.
 
 ![mynd](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Cutter%20box.png)
 
