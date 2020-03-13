@@ -5,6 +5,6 @@ Síðan notaði ég tracebitmap til að taka af litinn af quagmire chungus
 
 ![mynd](https://github.com/Agust-jens/VESM1VS05AU/blob/master/cutter%20box%20r%C3%A9tt%20st%C3%A6r%C3%B0.png)
 
-[Hérna er .pdf skráin til að hlaða niður](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Cutter%20box.svg)
+[Hérna er .pdf skráin til að hlaða niður](https://github.com/Agustjens/VESM1VS05AU/blob/master/cutter%20box%20r%C3%A9tt%20st%C3%A6r%C3%B0.svg)
 
 # [Inkscape](https://github.com/Agust-jens/VESM1VS05AU/blob/master/cutter%20box%20r%C3%A9tt%20st%C3%A6r%C3%B0.svg)
