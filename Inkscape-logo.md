@@ -3,3 +3,5 @@
 ![](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Logo.png)
 
 [Niðurhlaða logo](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Logo.svg)
+
+[Geymslukassi](https://github.com/Agust-jens/VESM1VS05AU/wiki/Geymslukassi)
