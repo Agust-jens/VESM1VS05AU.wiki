@@ -7,4 +7,4 @@ Síðan notaði ég tracebitmap til að taka af litinn af quagmire chungus
 
 [Hérna er .pdf skráin til að hlaða niður](https://github.com/Agust-jens/VESM1VS05AU/blob/master/Cutter%20box.svg)
 
-[Inkscape](https://github.com/Agust-jens/VESM1VS05AU/wiki/Inkscape-logo)
+# [Inkscape](https://github.com/Agust-jens/VESM1VS05AU/wiki/Inkscape-logo)
