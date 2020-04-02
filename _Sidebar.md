@@ -2,4 +2,4 @@
 * [logo](https://github.com/Agust-jens/VESM1VS05AU/wiki/Inkscape-logo)
 * [Geymslukassi](https://github.com/Agust-jens/VESM1VS05AU/wiki/Geymslukassi)
 * [Simon Says](https://github.com/Agust-jens/VESM1VS05AU/wiki/Simon-Says)
-[Dc motor og transistor](https://github.com/Agust-jens/VESM1VS05AU/wiki/DC-motor-og-Transistors)
+* [Dc motor og transistor](https://github.com/Agust-jens/VESM1VS05AU/wiki/DC-motor-og-Transistors)
