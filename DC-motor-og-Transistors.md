@@ -1,7 +1,11 @@
 Dc motor og transistor
 1.
-i = 
+i =
+
 ii =
+
 iii =
+
 iv =
+
 v =
