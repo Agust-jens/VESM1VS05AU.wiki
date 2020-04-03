@@ -11,3 +11,7 @@ iii = DC mótor geta snúist í báðar áttir (réttsælis eða rangsælis) og 
 iv = Transistor er hálfleiðari tæki notuð til að magna eða skipta um rafræn merki og rafmagn. Það er samsett úr hálfleiðara efni venjulega með a.m.k þremur skautum til að tengjast ytri hringrás.
 
 v = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-ið er í miðjuinni. NPN transistor er með rafeindir sem er með meirihluta af charge carrier. en PNP transistor er með göt sem meirihluta af charge carrier. NPN transistor eru hraðari en PNP þess vegna eru þeir meira valinn
+
+2.
+
+
