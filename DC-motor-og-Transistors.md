@@ -16,6 +16,10 @@ V = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-i�
 
 3.
 
+I =
+
+II =
+
 4.
 
 6.2 Servo Motors
