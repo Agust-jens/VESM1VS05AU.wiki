@@ -1,4 +1,4 @@
-Dc motor og transistor
+6.1 Dc motor og transistor
 
 1.
 
@@ -14,4 +14,8 @@ V = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-i�
 
 2.
 
+3.
 
+4.
+
+6.2 Servo Motors
