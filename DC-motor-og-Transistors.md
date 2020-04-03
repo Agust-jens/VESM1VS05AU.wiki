@@ -2,15 +2,15 @@ Dc motor og transistor
 
 1.
 
-i = Stepper mótor notar ekki dc current þeir vanalega nota ac. Stepper mótor er notað í opnuðum loop en DC mótor notar í lokuðum loop. stepper mótor er auðvelt að stjórna með microprocessors og öðrum stjórnbúnaði.
+I = Stepper mótor notar ekki dc current þeir vanalega nota ac. Stepper mótor er notað í opnuðum loop en DC mótor notar í lokuðum loop. stepper mótor er auðvelt að stjórna með microprocessors og öðrum stjórnbúnaði.
 
-ii = Servo mótorinn er með takmarkaðan snúning en dc mótor snýr Servo mótorinn samanstendur af þriggja víra kerfum sem kallast Power, Ground og Control en DC mótor er bara með tvö víra kerfi sem kallast Power og Ground. Servo mótor er samsettur af fjórum hlutum DC mótor, gírbúnaði, stjórnrás og stöðuskynjara. DC mótor samanstendur ekki af neinum samsetningum og til þess að stjórna servo mótor er notað PWM merki.
+II = Servo mótorinn er með takmarkaðan snúning en dc mótor snýr Servo mótorinn samanstendur af þriggja víra kerfum sem kallast Power, Ground og Control en DC mótor er bara með tvö víra kerfi sem kallast Power og Ground. Servo mótor er samsettur af fjórum hlutum DC mótor, gírbúnaði, stjórnrás og stöðuskynjara. DC mótor samanstendur ekki af neinum samsetningum og til þess að stjórna servo mótor er notað PWM merki.
 
-iii = DC mótor geta snúist í báðar áttir (réttsælis eða rangsælis) og hægt er að stjórna þeim með því að snúa polarity beittu spennunnar.hreyflarnir eru í raun að búa til kraft í báðar áttir
+III = DC mótor geta snúist í báðar áttir (réttsælis eða rangsælis) og hægt er að stjórna þeim með því að snúa polarity beittu spennunnar.hreyflarnir eru í raun að búa til kraft í báðar áttir
 
-iv = Transistor er hálfleiðari tæki notuð til að magna eða skipta um rafræn merki og rafmagn. Það er samsett úr hálfleiðara efni venjulega með a.m.k þremur skautum til að tengjast ytri hringrás.
+IV = Transistor er hálfleiðari tæki notuð til að magna eða skipta um rafræn merki og rafmagn. Það er samsett úr hálfleiðara efni venjulega með a.m.k þremur skautum til að tengjast ytri hringrás.
 
-v = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-ið er í miðjuinni. NPN transistor er með rafeindir sem er með meirihluta af charge carrier. en PNP transistor er með göt sem meirihluta af charge carrier. NPN transistor eru hraðari en PNP þess vegna eru þeir meira valinn
+V = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-ið er í miðjuinni. NPN transistor er með rafeindir sem er með meirihluta af charge carrier. en PNP transistor er með göt sem meirihluta af charge carrier. NPN transistor eru hraðari en PNP þess vegna eru þeir meira valinn
 
 2.
 
