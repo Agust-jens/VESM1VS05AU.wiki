@@ -16,9 +16,9 @@ V = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-i�
 
 3.
 
-I =
+I = Það þarf að stjórna magni sem er afhentur og álagið án þess að dreifa einhverjum sóunarkrafti
 
-II =
+II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn við örugg stig og koma í veg fyrir ofhitnun, Transistor er til að Þeir geta magnað tíðniinntak aðeins ef aflgjafinn er sæmilega stöðugur spenna og diode er að leiða rafmagn í eina átt en ekki hina.
 
 4.
 
