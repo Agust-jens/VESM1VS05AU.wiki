@@ -1,5 +1,6 @@
 Dc motor og transistor
 1.
+
 i =
 
 ii =
