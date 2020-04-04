@@ -30,6 +30,10 @@
 
    II = þau bæði geyma raforku en rafþéttari þarf að fylla með rafmagni frá utanaðkomandi uppruna og batterí býr til sin eigin rafmagn.
 
-   III = a) 
+   III = a)
+
+         b)
+
+         c)
 
    IV = 90 gráður
