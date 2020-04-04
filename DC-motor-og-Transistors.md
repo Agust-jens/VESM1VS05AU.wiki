@@ -23,3 +23,9 @@ II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn vi�
 4.
 
 6.2 Servo Motors
+
+1. 
+
+2.              
+
+3. 
