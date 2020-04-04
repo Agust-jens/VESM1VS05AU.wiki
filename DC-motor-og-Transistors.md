@@ -28,4 +28,4 @@ II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn vi�
 
 2.              
 
-3. 
+3. þéttið virkar sem biðminni fyrir straum og þéttarinn mun hjálpa með því að slétta út núverandi toppana
