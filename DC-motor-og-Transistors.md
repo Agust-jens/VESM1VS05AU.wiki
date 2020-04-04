@@ -30,8 +30,8 @@ II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn vi�
 
 3. 
 
-I = þéttið virkar sem biðminni fyrir straum og þéttarinn mun hjálpa með því að slétta út núverandi toppana
+I = Rafþéttið virkar sem biðminni fyrir straum og rafþéttarinn mun líka hjálpa til sem gerir það að verkum að það gengur vel.
 
-II =
+II = þau bæði geyma raforku en rafþéttari þarf að fylla með rafmagni frá utanaðkomandi uppruna og batterí býr til sin eigin rafmagn.
 
 III =
