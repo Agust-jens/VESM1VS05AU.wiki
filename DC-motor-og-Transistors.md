@@ -28,6 +28,6 @@
 
    II = þau bæði geyma raforku en rafþéttari þarf að fylla með rafmagni frá utanaðkomandi uppruna og batterí býr til sin eigin rafmagn.
 
-III =
+   III =
 
-IV =
+   IV =
