@@ -23,6 +23,7 @@
 1. 
 
 2. I = [Tinkercad af Servo motors](https://www.tinkercad.com/things/eg18YIqdC4Z-servo-motor)
+
    II = Verkleg
 
 3. I = Rafþéttið virkar sem biðminni fyrir straum og rafþéttarinn mun líka hjálpa til sem gerir það að verkum að það gengur vel.
