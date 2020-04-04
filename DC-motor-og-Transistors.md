@@ -12,11 +12,9 @@
 
 2. [Tinkercad af DC motor](https://www.tinkercad.com/things/6vosAygr8DX-dc-motor)
 
-3.
+3. I = Það þarf að stjórna magni sem er afhentur og álagið án þess að dreifa einhverjum sóunarkrafti
 
-I = Það þarf að stjórna magni sem er afhentur og álagið án þess að dreifa einhverjum sóunarkrafti
-
-II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn við örugg stig og koma í veg fyrir ofhitnun, Transistor er til að Þeir geta magnað tíðniinntak aðeins ef aflgjafinn er sæmilega stöðugur spenna og diode er að leiða rafmagn í eina átt en ekki hina.
+   II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn við örugg stig og koma í veg fyrir ofhitnun, Transistor er til að Þeir geta magnað tíðniinntak aðeins ef aflgjafinn er sæmilega stöðugur spenna og diode er að leiða rafmagn í eina átt en ekki hina.
 
 4.
 
@@ -26,11 +24,9 @@ II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn vi�
 
 2. [Tinkercad af Servo motors](https://www.tinkercad.com/things/eg18YIqdC4Z-servo-motor)     
 
-3. 
+3. I = Rafþéttið virkar sem biðminni fyrir straum og rafþéttarinn mun líka hjálpa til sem gerir það að verkum að það gengur vel.
 
-I = Rafþéttið virkar sem biðminni fyrir straum og rafþéttarinn mun líka hjálpa til sem gerir það að verkum að það gengur vel.
-
-II = þau bæði geyma raforku en rafþéttari þarf að fylla með rafmagni frá utanaðkomandi uppruna og batterí býr til sin eigin rafmagn.
+   II = þau bæði geyma raforku en rafþéttari þarf að fylla með rafmagni frá utanaðkomandi uppruna og batterí býr til sin eigin rafmagn.
 
 III =
 
