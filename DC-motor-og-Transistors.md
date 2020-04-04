@@ -35,3 +35,5 @@ I = Rafþéttið virkar sem biðminni fyrir straum og rafþéttarinn mun líka h
 II = þau bæði geyma raforku en rafþéttari þarf að fylla með rafmagni frá utanaðkomandi uppruna og batterí býr til sin eigin rafmagn.
 
 III =
+
+IV =
