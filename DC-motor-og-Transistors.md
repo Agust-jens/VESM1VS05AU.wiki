@@ -26,7 +26,7 @@ II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn vi�
 
 1. 
 
-2.              
+2. [Tinkercad af Servo motors](https://www.tinkercad.com/things/eg18YIqdC4Z-servo-motor)     
 
 3. 
 
