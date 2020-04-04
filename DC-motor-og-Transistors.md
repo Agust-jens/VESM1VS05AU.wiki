@@ -32,8 +32,8 @@
 
    III = a. DC mótor hjálpar til við að umbreyta raforku í vélrænni orku, DC mótor er notað í lokuðum loop
 
-b. Stepper mótor er notað í opnuðum loop og það er auðvelt að stjórna með microprocessors og öðrum stjórnbúnaði.
+   b. Stepper mótor er notað í opnuðum loop og það er auðvelt að stjórna með microprocessors og öðrum stjórnbúnaði.
 
-         c. Servo mótorinn er með takmarkaðan snúning, það er með þriggja víra kerfum sem kallast Power, Ground og Control, til þess að stjórna servo mótor er notað PWM merki.
+   c. Servo mótorinn er með takmarkaðan snúning, það er með þriggja víra kerfum sem kallast Power, Ground og Control, til þess að stjórna servo mótor er notað PWM merki.
 
    IV = 90 gráður
