@@ -12,7 +12,7 @@ IV = Transistor er hálfleiðari tæki notuð til að magna eða skipta um rafr�
 
 V = NPN N-ið samlokar P-ið sem er í miðjunni og PNP gerir það sama en N-ið er í miðjuinni. NPN transistor er með rafeindir sem er með meirihluta af charge carrier. en PNP transistor er með göt sem meirihluta af charge carrier. NPN transistor eru hraðari en PNP þess vegna eru þeir meira valinn
 
-2.
+2. [Tinkercad af DC motor](https://www.tinkercad.com/things/6vosAygr8DX-dc-motor)
 
 3.
 
