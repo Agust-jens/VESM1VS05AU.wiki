@@ -16,7 +16,7 @@
 
    II = Viðnánim er þarna svo að þau eru notuð til að takmarka strauminn við örugg stig og koma í veg fyrir ofhitnun, Transistor er til að Þeir geta magnað tíðniinntak aðeins ef aflgjafinn er sæmilega stöðugur spenna og diode er að leiða rafmagn í eina átt en ekki hina.
 
-4.
+4. [DC Motor verklegt myndband](https://www.youtube.com/watch?v=0UWvIyHUrh4)
 
 6.2 Servo Motors
 
