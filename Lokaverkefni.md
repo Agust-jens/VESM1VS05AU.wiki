@@ -1,4 +1,10 @@
-1.
+1. I = 5V aflgjafa
+
+   II = 
+
+   III = 
+
+   IV = 
 
 2.
 
