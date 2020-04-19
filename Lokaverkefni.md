@@ -7,15 +7,16 @@
    IV =
 
 
-2. potenitometer
-   I = 
+2. I = 
 
    II = 
 
    III =
 
 
-3. I = 
+3. Potenitometer
+   
+   I = 
 
    II = 
 
