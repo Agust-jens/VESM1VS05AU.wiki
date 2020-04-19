@@ -7,7 +7,8 @@
    IV =
 
 
-2. I = 
+2. potenitometer
+   I = 
 
    II = 
 
