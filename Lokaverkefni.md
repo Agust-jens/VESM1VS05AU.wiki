@@ -20,7 +20,7 @@
    
    I = Analog pinnarnir eru tengdar við Arduino analog til að digital converter ADC og breytir aðkomandi analog merki á milli 0V og 5V í ákveðnar tölur á milli 0-1023 (0 virkar líka).
 
-   II = 
+   II = það kemur ofl lítið rafmagn í gegnum potentiometer (1.6 volts) og það er ekki nóg til að kveikja á ljósinu
 
 
 4. Serial Monitor
