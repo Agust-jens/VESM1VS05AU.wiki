@@ -13,7 +13,7 @@
 
    II = til að mynda hringrás
 
-   III =
+   III = https://github.com/Agust-jens/VESM1VS05AU/blob/master/lokaverk%20code
 
 
 3. Potenitometer
@@ -34,9 +34,9 @@
 
 6. Ultrasonic Distance Sensor
    
-   I = 
+   I = e. capacitor virkar eins og battery hann getur haldið inni í sér rafmagni og svo sent það út í ákveðnu magmi og á akveðnum tíma.
 
-   II = 
+   II = servo motor var notaður fyrst í fjærstýrða bíla og er meira notað næuna í róbota og þessu mótor hefur bara verið notaður í það og er frekar góður í því en það er hægt að breyta honum í 360* en það er aðeins meiri vinna
 
 
 7. Light Theremin (hátalari og ljósviðnám)
