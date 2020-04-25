@@ -34,9 +34,24 @@
 
 6. **Ultrasonic Distance Sensor**
    
-   I = e. capacitor virkar eins og battery hann getur haldið inni í sér rafmagni og svo sent það út í ákveðnu magmi og á akveðnum tíma.
+   I = int distanceThreshold = 0;
 
-   II = servo motor var notaður fyrst í fjærstýrða bíla og er meira notað næuna í róbota og þessu mótor hefur bara verið notaður í það og er frekar góður í því en það er hægt að breyta honum í 360* en það er aðeins meiri vinna
+int cm = 0;
+
+long readUltrasonicDistance(int triggerPin, int echoPin) { pinMode(triggerPin, OUTPUT); // Clear the trigger digitalWrite(triggerPin, LOW); delayMicroseconds(2); // Sets the trigger pin to HIGH state for 10 microseconds digitalWrite(triggerPin, HIGH); delayMicroseconds(10); digitalWrite(triggerPin, LOW); pinMode(echoPin, INPUT); // Reads the echo pin, and returns the sound wave travel time in microseconds return pulseIn(echoPin, HIGH); }
+
+void setup() { Serial.begin(9600);
+
+pinMode(2, OUTPUT); pinMode(3, OUTPUT); pinMode(4, OUTPUT); }
+
+void loop() { // set threshold distance to activate LEDs distanceThreshold = 350; // measure the ping time in cm cm = 0.01723 * readUltrasonicDistance(7, 6); Serial.print(cm); Serial.print("cm, "); if (cm > distanceThreshold) { digitalWrite(2, LOW); digitalWrite(3, LOW); digitalWrite(4, LOW); } if (cm <= distanceThreshold && cm > distanceThreshold - 100) { digitalWrite(2, HIGH); digitalWrite(3, LOW); digitalWrite(4, LOW); } if (cm <= distanceThreshold - 100 && cm > distanceThreshold - 250) { digitalWrite(2, HIGH); digitalWrite(3, HIGH); digitalWrite(4, LOW); } if (cm <= distanceThreshold - 250 && cm > distanceThreshold - 350) { digitalWrite(2, HIGH); digitalWrite(3, HIGH); digitalWrite(4, HIGH); } if (cm <= distanceThreshold - 350) { digitalWrite(2, HIGH); digitalWrite(3, HIGH); digitalWrite(4, HIGH); } delay(100); // Wait for 100 millisecond(s) }
+
+   II = **Pin** er talan á hvaða arduino pinna þú vilt láta lesa púlsinn.
+
+        **Value** erhvernig tegund af púls þú vilt lesa, annaðhvort: HIGH eða LOW.
+
+        **Timeout** þarf ekki að nota en það er hversu margar míkrósekúndur þú vilt bíða þangað til að púlsinn byrjar 
+        venjulega er hann settur á 1 sekúndu
 
 
 7. **Light Theremin (hátalari og ljósviðnám)**
