@@ -4,7 +4,7 @@
 
    III = Þú notar stafræna pinnaham þegar þú ert að fást við merki sem eru annað hvort "kveikt" eða "slökkt", svo sem LED, rofi, eða annar stafrænn IC. Analog inntak er notað þegar þú vilt lesa spennumöguleika af einhverju.
 
-   IV =
+   IV = það stjórnar magnið sem afhentir álagið án þess að dreifa einhverjum sóunarkrafti.
 
 
 2. Pushbutton
