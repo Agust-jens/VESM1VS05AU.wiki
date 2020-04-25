@@ -48,9 +48,9 @@ void loop() { // set threshold distance to activate LEDs distanceThreshold = 350
 
    II = **Pin** er talan á hvaða arduino pinna þú vilt láta lesa púlsinn.
 
-       **Value** erhvernig tegund af púls þú vilt lesa, annaðhvort: HIGH eða LOW.
+**Value** erhvernig tegund af púls þú vilt lesa, annaðhvort: HIGH eða LOW.
 
-       **Timeout** þarf ekki að nota en það er hversu margar míkrósekúndur þú vilt bíða þangað til að púlsinn byrjar 
+**Timeout** þarf ekki að nota en það er hversu margar míkrósekúndur þú vilt bíða þangað til að púlsinn byrjar 
         venjulega er hann settur á 1 sekúndu
 
 
