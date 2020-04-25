@@ -1,6 +1,6 @@
 1. I = 5V aflgjafa
 
-   II = 
+   II = Þetta LED er tengdur við Arduino aðalflísinum og þú getur kveikt eða slökkt á honum þegar þú byrjar að skrifa kóða.
 
    III = 
 
@@ -9,7 +9,7 @@
 
 2. Pushbutton
    
-   I = ljósið myndi ekki koma
+   I = Það kemur ekki ljós.
 
    II = til að mynda hringrás
 
