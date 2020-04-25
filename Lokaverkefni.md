@@ -2,7 +2,7 @@
 
    II = Þetta LED er tengdur við Arduino aðalflísinum og þú getur kveikt eða slökkt á honum þegar þú byrjar að skrifa kóða.
 
-   III = 
+   III = Þú notar stafræna pinnaham þegar þú ert að fást við merki sem eru annað hvort "kveikt" eða "slökkt", svo sem LED, rofi, eða annar stafrænn IC. Analog inntak er notað þegar þú vilt lesa spennumöguleika af einhverju.
 
    IV =
 
