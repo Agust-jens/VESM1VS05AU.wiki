@@ -7,7 +7,7 @@
    IV = það stjórnar magnið sem afhentir álagið án þess að dreifa einhverjum sóunarkrafti.
 
 
-2. **Pushbutton**
+2. **Pushbutton** [Tinkercad](https://www.tinkercad.com/things/6GMxIiLJNHg-glorious-luulia/editel?tenant=circuits)
    
    I = Það kemur ekki ljós.
 
