@@ -9,9 +9,9 @@
 
 2. Pushbutton
    
-   I = 
+   I = ljósið myndi ekki koma
 
-   II = 
+   II = til að mynda hringrás
 
    III =
 
