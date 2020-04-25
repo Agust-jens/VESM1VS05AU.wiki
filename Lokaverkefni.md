@@ -7,7 +7,7 @@
    IV = það stjórnar magnið sem afhentir álagið án þess að dreifa einhverjum sóunarkrafti.
 
 
-2. ****Pushbutton
+****2. Pushbutton
    
    I = Það kemur ekki ljós.
 
