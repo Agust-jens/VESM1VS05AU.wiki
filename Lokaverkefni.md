@@ -13,7 +13,7 @@
 
    II = til að mynda hringrás
 
-   III = [Code]https://github.com/Agust-jens/VESM1VS05AU/blob/master/lokaverk%20code
+   III = https://github.com/Agust-jens/VESM1VS05AU/blob/master/lokaverk%20code
 
 
 3. Potenitometer
