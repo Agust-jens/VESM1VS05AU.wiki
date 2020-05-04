@@ -11,7 +11,7 @@
    
    I = Það kemur ekki ljós.
 
-   II = til að mynda hringrás
+   II = Mynda hringrás
 
    III = https://github.com/Agust-jens/VESM1VS05AU/blob/master/lokaverk%20code
 
