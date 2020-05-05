@@ -64,7 +64,7 @@
         venjulega er hann settur á 1 sekúndu
 
 
-7. **Light Theremin (hátalari og ljósviðnám)**
+7. **Light Theremin (hátalari og ljósviðnám)** [Tinkercad](https://www.tinkercad.com/things/l4a1jM6zIAK-light-theremin)
    I = duty cycle virkar þannig að hann sendir púls á einhverjum ákveðnum tíma og segjum eins og ég set hann á 60% þá sendir hann púls 60/100 sinnum eða 6 sinnum púls og svo 4 bil og svo aftur og aftur. svo getur þetta breyst með frequnzy og duty cycleið breytist eftir hversu nálægt þú ert frá t.d. einhverjum skynjara og því leingra sem þú ert í burtu hækkar tíðnin
 
    II = tíðni er mæld með hversu oft hljóð alda fer fram hjá hverja sekúndu
