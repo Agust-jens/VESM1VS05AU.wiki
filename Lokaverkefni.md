@@ -54,7 +54,7 @@
       distanceThreshold - 100 && cm > distanceThreshold - 250) { digitalWrite(2, HIGH); digitalWrite(3, HIGH); 
       digitalWrite(4, LOW); } if (cm <= distanceThreshold - 250 && cm > distanceThreshold - 350) { digitalWrite(2, HIGH); 
       digitalWrite(3, HIGH); digitalWrite(4, HIGH); } if (cm <= distanceThreshold - 350) { digitalWrite(2, HIGH); 
-      digitalWrite(3, HIGH); digitalWrite(4, HIGH); } delay(100); // Wait for 100 millisecond(s) }
+      digitalWrite(3, HIGH); digitalWrite(4, HIGH); } delay(100); }
 
    II = **Pin** er talan á hvaða arduino pinna þú vilt láta lesa púlsinn.
 
