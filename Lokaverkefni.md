@@ -16,23 +16,23 @@
    III = https://github.com/Agust-jens/VESM1VS05AU/blob/master/lokaverk%20code
 
 
-3. **Potenitometer**
+3. **Potenitometer** [Tinkercad](https://www.tinkercad.com/things/2FUCi6AVCDE-potentiometer)
    
    I = Analog pinnarnir eru tengdar við Arduino analog til að digital converter ADC og breytir aðkomandi analog merki á milli 0V og 5V í ákveðnar tölur á milli 0-1023 (0 virkar líka).
 
    II = það kemur ofl lítið rafmagn í gegnum potentiometer (1.6 volts) og það er ekki nóg til að kveikja á ljósinu
 
 
-4. **Serial Monitor**
+4. **Serial Monitor** [Tinkercad](https://www.tinkercad.com/things/0KCh5rCNc2X-serial-monitor)
    
    I = Með því að breyta serial begin þá ertu að breyta hversu mikið af inputs kemur á sekúndu. t.d. ef þú ert með 100 þá breytist serial monitorinn rosalega hægt en ef hann er 100.000 þá gerist það rosalega oft á sekúndu
 
-5. **Photoresistor**
+5. **Photoresistor** 
 
    I = gefur okkur tölur á milli 0 og 1023, en analogWrite() commandið vill fá tölur á milli 0 og 255. Við getum leyst þetta með því að nota map() commandið. map mun breyta einu gildi yfir í annað gildi. Ef við segjum map() commandinu að fara frá gildinu 0-1023, yfir í sviðið 0-255, map() mun þá kreista stærra gildinu (0-1023) í minna gildið (0-255).
 
 
-6. **Ultrasonic Distance Sensor**
+6. **Ultrasonic Distance Sensor** [Tinkercad](https://www.tinkercad.com/things/0BfeveURrny-ultrasonic-distance-sensor)
    
    I = int distanceThreshold = 0;
 
