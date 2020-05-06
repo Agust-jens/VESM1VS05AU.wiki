@@ -19,6 +19,8 @@
 
 
 3. **Potenitometer** [Tinkercad](https://www.tinkercad.com/things/2FUCi6AVCDE-potentiometer)
+
+   [tinkercad myndband](https://www.youtube.com/watch?v=jCRaqJahvWc) og [verklegt myndband](https://www.youtube.com/watch?v=x0jMQm9fWZs)
    
    I = Analog pinnarnir eru tengdar við Arduino analog til að digital converter ADC og breytir aðkomandi analog merki á milli 0V og 5V í ákveðnar tölur á milli 0-1023 (0 virkar líka).
 
