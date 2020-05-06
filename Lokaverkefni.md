@@ -28,6 +28,8 @@
 
 
 4. **Serial Monitor** [Tinkercad](https://www.tinkercad.com/things/0KCh5rCNc2X-serial-monitor)
+
+   [tinkercad myndband](https://www.youtube.com/watch?v=TFoBvvic7Pk) og [verklegt myndband](https://www.youtube.com/watch?v=n62mQa2FNy8)
    
    I = Með því að breyta serial begin þá ertu að breyta hversu mikið af inputs kemur á sekúndu. t.d. ef þú ert með 100 þá breytist serial monitorinn rosalega hægt en ef hann er 100.000 þá gerist það rosalega oft á sekúndu
 
