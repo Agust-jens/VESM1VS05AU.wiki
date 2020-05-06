@@ -39,6 +39,8 @@
 
 
 6. **Ultrasonic Distance Sensor** [Tinkercad](https://www.tinkercad.com/things/0BfeveURrny-ultrasonic-distance-sensor)
+
+   [tinkercad myndband](https://www.youtube.com/watch?v=1WHtLACl21o) og
    
    I = int distanceThreshold = 0;
 
