@@ -9,7 +9,7 @@
 
 2. **Pushbutton** [Tinkercad](https://www.tinkercad.com/things/6GMxIiLJNHg-glorious-luulia/editel?tenant=circuits)
 
-   [tinkercad myndband](https://www.youtube.com/watch?v=xV30KIHQjLk)   [verklegt myndband](https://www.youtube.com/watch?v=XPzH_758FYQ)
+   [tinkercad myndband](https://www.youtube.com/watch?v=xV30KIHQjLk) og  [verklegt myndband](https://www.youtube.com/watch?v=XPzH_758FYQ)
    
    I = Það kemur ekki ljós.
 
